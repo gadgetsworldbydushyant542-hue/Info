@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encrypted Profile</title>
+
+  <style>
+    body {
+      background: #000;
+      color: #00ff88;
+      font-family: "Courier New", monospace;
+      padding: 40px;
+    }
+
+    .terminal {
+      max-width: 800px;
+      margin: auto;
+      border: 1px solid #00ff88;
+      padding: 30px;
+      box-shadow: 0 0 20px #00ff88;
+    }
+
+    .line {
+      margin: 15px 0;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 2px solid #00ff88;
+      width: 0;
+      animation: typing 2.5s steps(40, end) forwards, blink .75s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 32ch; }
+    }
+    @keyframes blink {
+      from, to { border-color: transparent; }
+      50% { border-color: #00ff88; }
+    }
+
+    .tag {
+      color: #009955;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="terminal">
+    <div class="line">INITIALIZING PROFILE...</div>
+
+    <p class="tag">>> Identity:</p>
+    <p>[ DUSHYANT YADAV ] — Status: <span style="color:#ff4444;">REDACTED</span></p>
+
+    <p class="tag">>> Geo-Node:</p>
+    <p>Guna, Madhya Pradesh (IN-09)</p>
+
+    <p class="tag">>> Signal Profile:</p>
+    <p>Silent Observer • Low Presence • High Awareness</p>
+
+    <p class="tag">>> Activity Pattern:</p>
+    <p>Listening more than speaking. Watching more than showing.</p>
+
+    <p class="tag">>> Note:</p>
+    <p>Not a hacker — just someone who understands the noise.</p>
+
+  </div>
+
+</body>
+</html>
